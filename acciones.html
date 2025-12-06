@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acciones | Huellitas Seguras</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-paw"></i> Cuidando Huellitas
+                </a>
+                <div class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobre.html">Sobre la Campaña</a></li>
+                    <li><a href="acciones.html" class="active">Cómo Participar</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <section style="background-color: var(--primary-blue); color: white; padding: 40px 0; text-align: center;">
+            <div class="container">
+                <h2>¿Cómo puedes participar?</h2>
+                <p>Tu ayuda es fundamental para transformar realidades.</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="actions-grid">
+                <!-- Tarjeta 1 -->
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Donaciones</h3>
+                    <p>Aporta insumos médicos, alimento o ayuda económica para mantener el refugio temporal.</p>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <h3>Voluntariado</h3>
+                    <p>Dona tu tiempo. Necesitamos paseadores, diseñadores gráficos y gestores de redes sociales.</p>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-home"></i></div>
+                    <h3>Hogar Temporal</h3>
+                    <p>Ofrece un espacio seguro mientras encontramos una familia definitiva para nuestros rescatados.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-bottom: 60px;">
+                <a href="contacto.html" class="btn btn-primary">Quiero unirme</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h4>Cuidando Huellitas Sonsonate</h4>
+                    <p></p>
+                </div>
+           
+                <div>
+                    <i class="fab fa-facebook fa-lg" style="margin-right: 10px;"></i>
+                    <i class="fab fa-instagram fa-lg"></i>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">
+                &copy; 2024 Huellitas Seguras. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
